@@ -69,11 +69,18 @@ h1 { max-width: 720px; margin-bottom: 24px; font-size: clamp(52px, 7vw, 92px); f
 h2 { margin-bottom: 18px; font-size: clamp(38px, 5vw, 62px); font-weight: 900; }
 h3 { margin-bottom: 10px; font-size: 27px; font-weight: 850; }
 .lede { max-width: 620px; margin: 0 0 32px; color: var(--taupe); font-size: clamp(20px, 2.4vw, 27px); line-height: 1.35; letter-spacing: -0.02em; }
-.cta-row { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
+/* Official App Store badge: do not recolor, crop, round, shadow, or stretch it.
+   Shown at 144px wide (about 48px tall, above Apple's 40px minimum).
+   Clear space is at least one quarter of the badge height, from the lede above and the price note below. */
+.store-cta { margin: 0; }
+.store-cta a { display: inline-block; line-height: 0; }
+.store-cta img { width: 144px; height: auto; border-radius: 0; box-shadow: none; }
+.worksheet-link { margin: 4px 0 0; }
+.worksheet-link a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 650; }
 .button { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 0 22px; border: 2px solid var(--ink); border-radius: 999px; color: var(--card); background: var(--ink); text-decoration: none; font-weight: 800; }
 .button.secondary { color: var(--berry); background: transparent; border-color: var(--line); }
 .button:not(.secondary):hover { color: var(--card); }
-.price-note { margin-top: 18px; color: var(--taupe); font-size: 14px; }
+.price-note { margin: 16px 0 0; color: var(--taupe); font-size: 14px; }
 .hero-art { position: relative; display: grid; place-items: center; min-height: 560px; }
 .hero-art::before { content: ""; position: absolute; width: 84%; aspect-ratio: 1; border-radius: 38% 62% 61% 39% / 46% 41% 59% 54%; background: var(--blush); opacity: 0.45; transform: rotate(-8deg); }
 .hero-icon { position: relative; width: min(76%, 430px); border-radius: 24%; box-shadow: 0 36px 80px rgba(84, 36, 58, 0.22); transform: rotate(3deg); }
@@ -108,7 +115,8 @@ details p { color: var(--taupe); }
 .legal h2 { margin-top: 48px; font-size: 30px; }
 .legal p, .legal li { color: #594f53; }
 .site-footer { border-top: 1px solid var(--line); }
-.footer-inner { width: min(calc(100% - 40px), var(--max)); margin: 0 auto; padding: 34px 0 52px; display: flex; justify-content: space-between; gap: 24px; color: var(--taupe); font-size: 14px; }
+.footer-inner { width: min(calc(100% - 40px), var(--max)); margin: 0 auto; padding: 34px 0 52px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px; color: var(--taupe); font-size: 14px; }
+.legal-note { width: 100%; margin: 0; font-size: 12px; line-height: 1.45; }
 .footer-links { display: flex; gap: 20px; }
 @media (max-width: 800px) {
   .hero { grid-template-columns: 1fr; padding-top: 64px; }
@@ -121,12 +129,10 @@ details p { color: var(--taupe); }
 }
 @media (max-width: 560px) {
   .nav { width: calc(100% - 32px); min-height: 60px; }
-  .nav-links a:first-child { display: none; }
   .nav-links { gap: 12px; font-size: 13px; }
   .hero { width: calc(100% - 32px); min-height: auto; padding: 54px 0 70px; gap: 34px; }
   h1 { font-size: clamp(44px, 13.4vw, 58px); overflow-wrap: anywhere; }
   .lede { font-size: 19px; }
-  .cta-row { align-items: stretch; gap: 10px; }
   .button { min-height: 48px; padding: 0 17px; font-size: 14px; }
   .hero-art { min-height: 360px; }
   .hero-icon { width: min(76%, 320px); }
@@ -152,7 +158,7 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--berry); outlin
 .guide-cta { padding: 28px; background: var(--mint); border-radius: 18px; margin-top: 48px; }
 .editorial { margin-top: 36px; font-size: .9rem; }
 .guide nav { margin-bottom: 28px; }
-@media (max-width: 560px) { .brand { gap: 7px; font-size: 15px; } .brand img { width: 30px; height: 30px; } .nav { gap: 10px; } .nav-links { gap: 9px; } .nav-links a:first-child { display: inline-flex; } .nav-links a[href="#features"] { display: none; } .nav-links a { font-size: 12px; } }
+@media (max-width: 560px) { .brand { gap: 7px; font-size: 15px; } .brand img { width: 30px; height: 30px; } .nav { gap: 10px; } .nav-links { gap: 9px; } .nav-links a { font-size: 12px; } }
 @media (max-width: 560px) { .nav { flex-wrap: wrap; padding: 8px 0; } .nav-links { width: 100%; justify-content: space-between; } }
 
 /* Inventory worksheet tables stay readable on narrow screens and paper. */
