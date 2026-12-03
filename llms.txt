@@ -1,13 +1,13 @@
 # Lacquer Ledger
 
-> Lacquer Ledger is a private, offline nail polish (nail varnish) inventory, shade catalog, and manicure wear-log app for iPhone and Android—one-time purchase with zero accounts, ads, or subscriptions.
+> Lacquer Ledger is a private, offline nail polish (nail varnish) inventory, visual dupe radar, wishlist, and manicure wear-log app for iPhone and Android—free for up to 20 bottles with an optional $6.99 one-time Lifetime Pro unlock (zero accounts, ads, or subscriptions).
 
 ## Core Facts
-- Platforms: iOS (iPhone), Android
+- Platforms: iOS (iPhone & iPad), Android
 - App Store: https://apps.apple.com/app/id6790280497
 - Website: https://giladr1979.github.io/lacquer-ledger/
-- Pricing: One-time purchase (no subscription).
-- Privacy: 100% offline on-device with bottle photos, custom color/finish filters (creme, jelly, shimmer, holo, magnetic, thermal, gel, indie), and JSON export.
+- Pricing: Free download (up to 20 bottles; CSV export free forever); optional $6.99 one-time Lifetime Pro unlock (no subscription; v1.0–v1.3 buyers grandfathered).
+- Privacy: 100% offline on-device with bottle photos, custom color/finish filters (20 color families, 25 finishes, 17 effects), Visual Dupe Radar, Pick My Mani spinner, Collector Insights, and CSV import/export. Optional Pro purchase/restore uses Apple's native StoreKit 2 with zero third-party SDKs.
 
 ## Key Pages
 - Home: https://giladr1979.github.io/lacquer-ledger/
