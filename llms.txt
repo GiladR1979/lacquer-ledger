@@ -15,5 +15,8 @@
 - Nail Polish Inventory Guide: https://giladr1979.github.io/lacquer-ledger/guides/polish-inventory.html
 - Gel & Indie Nail Polish / Nail Varnish Tracker: https://giladr1979.github.io/lacquer-ledger/guides/gel-and-indie-nail-polish-tracker.html
 - Duplicate Polish Check: https://giladr1979.github.io/lacquer-ledger/guides/duplicate-polish-check.html
+- Spot Nail Polish Dupes Before Buying: https://giladr1979.github.io/lacquer-ledger/guides/nail-polish-dupe-finder.html
+- Nail Polish Destash Checklist: https://giladr1979.github.io/lacquer-ledger/guides/nail-polish-destash-checklist.html
 - Polish Wear Log: https://giladr1979.github.io/lacquer-ledger/guides/polish-wear-log.html
 - Spreadsheet or App: https://giladr1979.github.io/lacquer-ledger/guides/spreadsheet-or-app.html
+- Creator Portfolio: https://gilad-ronen.vercel.app/
